@@ -1,4 +1,3 @@
-<!-- ©2026 Nipuna Lakruwan | All Rights Reserved | CC BY-NC-ND 4.0 | github.com/Nipuna-Lakruwan | Unauthorized copying is strictly prohibited -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Nipuna%20Lakruwan&fontSize=52&fontColor=fff&animation=twinkling&fontAlignY=38&desc=building%20things%20that%20think%20%F0%9F%A7%A0&descSize=18&descAlignY=60&descAlign=50" width="100%" alt="Nipuna Lakruwan, building things that think"/>
 
 <div align="center">
@@ -92,6 +91,9 @@ Side effect: my Mac now judges my tab count. It is not wrong.
 | 🎓 [Face-recognition attendance](https://github.com/Nipuna-Lakruwan/face-recognition-based-attendance-system-py) | Real-time attendance from a webcam | The natural predator of proxy attendance |
 | ☕ [Java Project-Based Learning](https://github.com/Nipuna-Lakruwan/Java-Project-Based-Learning) | Progressively harder Java projects for beginners | My most-starred repo. Teaching keeps me honest |
 
+### 🔧 Merged upstream
+**[Haystack #13781](https://github.com/deepset-ai/haystack/pull/13781)**: its default BM25 search was splitting Sinhala, Tamil, Hindi and Bengali words into fragments. My fix, with tests, is merged.
+
 <div align="center"><a href="https://nipuna-lakruwan.github.io"><b>More on my portfolio →</b></a> <sub>(there's a laptop there that talks back)</sub></div>
 
 ---
@@ -162,7 +164,7 @@ Side effect: my Mac now judges my tab count. It is not wrong.
 
 ---
 
-<div align="center"><sub><a href="./LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey?style=flat-square&logo=creative-commons&logoColor=white&labelColor=0d1117" alt="&#76;&#105;&#99;&#101;&#110;&#115;&#101;&#58;&#32;&#67;&#67;&#32;&#66;&#89;&#45;&#78;&#67;&#45;&#78;&#68;&#32;&#52;&#46;&#48;"/></a>&nbsp;<img src="https://img.shields.io/badge/Copyright-2026%20Nipuna%20Lakruwan-58A6FF?style=flat-square&labelColor=0d1117" alt="&#67;&#111;&#112;&#121;&#114;&#105;&#103;&#104;&#116;"/></sub><br/><sub>&#169; 2026 <strong>&#78;&#105;&#112;&#117;&#110;&#97;&#32;&#76;&#97;&#107;&#114;&#117;&#119;&#97;&#110;</strong>. All custom design, SVG assets, layout, and content in this repository are protected under the <a href="./LICENSE">CC BY-NC-ND 4.0</a> license.<br/>You may <strong>not</strong> copy, clone, or repurpose any part of this profile without explicit written permission.<br/>Violations may be subject to a <strong>DMCA takedown</strong>. For permissions: <a href="mailto:senarath.lakruwan@gmail.com">senarath.lakruwan@gmail.com</a></sub></div>
+<div align="center"><sub><a href="./LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey?style=flat-square&logo=creative-commons&logoColor=white&labelColor=0d1117" alt="&#76;&#105;&#99;&#101;&#110;&#115;&#101;&#58;&#32;&#67;&#67;&#32;&#66;&#89;&#45;&#78;&#67;&#45;&#78;&#68;&#32;&#52;&#46;&#48;"/></a>&nbsp;<img src="https://img.shields.io/badge/Copyright-2026%20Nipuna%20Lakruwan-58A6FF?style=flat-square&labelColor=0d1117" alt="&#67;&#111;&#112;&#121;&#114;&#105;&#103;&#104;&#116;"/></sub><br/><sub>&#169; 2026 <strong>&#78;&#105;&#112;&#117;&#110;&#97;&#32;&#76;&#97;&#107;&#114;&#117;&#119;&#97;&#110;</strong>. All custom design, SVG assets, layout, and content in this repository are protected under the <a href="./LICENSE">CC BY-NC-ND 4.0</a> license.</sub></div>
 
 <!-- ©2026 Nipuna Lakruwan | CC BY-NC-ND 4.0 | End of profile -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&reversal=true" width="100%" alt=""/>
